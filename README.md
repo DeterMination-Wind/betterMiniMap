@@ -33,3 +33,7 @@ Put the betterMiniMap JAR from Releases in Mindustry's mods directory and restar
 ~~~powershell
 gradle deploy
 ~~~
+
+## 文档
+
+开发与维护文档见 [docs/README.md](docs/README.md)（架构、开发、发布、测试、术语表）。
